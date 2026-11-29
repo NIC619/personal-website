@@ -38,7 +38,7 @@ npm run start
 
 Edit your website content in:
 
-- `/Users/nic619/Library/CloudStorage/Dropbox/Mac (2)/Documents/Projects/personal-website/src/site-data.js`
+- `src/site-data.js`
 
 Any item can contain nested `children` recursively.
 
@@ -53,23 +53,23 @@ If `icon` is omitted, the site auto-loads the favicon from the link domain. `mai
 ## Branding and social assets
 
 - Favicon and app icons are defined in:
-  - `/Users/nic619/Library/CloudStorage/Dropbox/Mac (2)/Documents/Projects/personal-website/app/icon.svg`
-  - `/Users/nic619/Library/CloudStorage/Dropbox/Mac (2)/Documents/Projects/personal-website/app/favicon.svg`
-  - `/Users/nic619/Library/CloudStorage/Dropbox/Mac (2)/Documents/Projects/personal-website/app/apple-icon.js`
+  - `app/icon.svg`
+  - `app/favicon.svg`
+  - `app/apple-icon.js`
 - Open Graph image is generated in:
-  - `/Users/nic619/Library/CloudStorage/Dropbox/Mac (2)/Documents/Projects/personal-website/app/opengraph-image.js`
+  - `app/opengraph-image.js`
 - SEO/social metadata is configured in:
-  - `/Users/nic619/Library/CloudStorage/Dropbox/Mac (2)/Documents/Projects/personal-website/app/layout.js`
+  - `app/layout.js`
 
 ## Project structure
 
-- `/Users/nic619/Library/CloudStorage/Dropbox/Mac (2)/Documents/Projects/personal-website/app/layout.js`: app layout + metadata
-- `/Users/nic619/Library/CloudStorage/Dropbox/Mac (2)/Documents/Projects/personal-website/app/page.js`: page UI + recursive rendering
-- `/Users/nic619/Library/CloudStorage/Dropbox/Mac (2)/Documents/Projects/personal-website/app/opengraph-image.js`: social preview image
-- `/Users/nic619/Library/CloudStorage/Dropbox/Mac (2)/Documents/Projects/personal-website/app/apple-icon.js`: Apple touch icon
-- `/Users/nic619/Library/CloudStorage/Dropbox/Mac (2)/Documents/Projects/personal-website/app/globals.css`: design tokens + all styles
-- `/Users/nic619/Library/CloudStorage/Dropbox/Mac (2)/Documents/Projects/personal-website/src/site-data.js`: editable profile/sections data
-- `/Users/nic619/Library/CloudStorage/Dropbox/Mac (2)/Documents/Projects/personal-website/public/pfp.png`: profile image asset
+- `app/layout.js`: app layout + metadata
+- `app/page.js`: page UI + recursive rendering
+- `app/opengraph-image.js`: social preview image
+- `app/apple-icon.js`: Apple touch icon
+- `app/globals.css`: design tokens + all styles
+- `src/site-data.js`: editable profile/sections data
+- `public/pfp.png`: profile image asset
 
 ## Deploy to GitHub + Vercel
 
