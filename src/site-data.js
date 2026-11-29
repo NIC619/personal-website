@@ -33,9 +33,13 @@ export const siteData = {
       items: [
         {
           title: "Puffer Finance",
-          meta: "Project Tech Lead • Jun 2025 — Present",
+          meta: "Tech Lead, UniFi • Jun 2025 — Nov. 2026",
           bullets: [
-            "Led the development of UniFi, a fork of OP Stack, supporting Based Sequencing and enabling L1↔L2 synchronous composability through the Signal Service and Real-Time Proving",
+            "Led development of UniFi, a fork of the OP Stack, supporting Based Sequencing and L1↔L2 synchronous composability through the Signal Service and Real-Time Proving",
+            "Lead designer and main implementer of L1↔L2 synchronous composability: wrote the design specs covering derivation protocol changes for signal import, backend components and the SDK, then built it end to end",
+            "Owned the rollup stack as tech lead, from rollup derivation, batcher and proposer (Go) and TEE proving (Rust) through the bridge, a Blockscout-based explorer, and Prometheus/Grafana monitoring; set technical direction and reviewed the team's code",
+            "Led UniFi's external security audits with OpenZeppelin, from scoping through remediation",
+            "Ran testnet and mainnet node operations and the TEE prover fleet, including incident response, release deploys, an operator manual, public protocol docs and partner support",
             "Designed Puffer Preconf AVS, which provides cryptoeconomic transaction preconfirmations for L2s",
           ],
         },
